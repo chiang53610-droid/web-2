@@ -184,3 +184,133 @@ button { font:inherit; }
   .site-footer { padding-top:65px; }.footer-main { grid-template-columns:1fr; gap:55px; }.footer-links { gap:20px; }.footer-bottom { gap:20px; flex-direction:column; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation-duration:.001ms!important; animation-iteration-count:1!important; transition-duration:.001ms!important; } }
+
+/* VibeSync brand layer — Flighty-inspired structure, wholly new product system */
+:root { --ink:#190f25; --muted:#71677d; --line:#e9e2ef; --paper:#faf7fc; --blue:#7d48f5; --night:#160d23; --orange:#ff7433; --pink:#f04fa2; --violet:#7d48f5; }
+body { background:#fffdfd; color:var(--ink); }
+.announcement { background:linear-gradient(90deg,#1a0d28,#321348 48%,#1a0d28); }
+.live-dot { background:#ff843d; box-shadow:0 0 0 4px rgba(255,132,61,.15); }
+.brand-mark { background:linear-gradient(145deg,#6f38ee,#9c54f6 58%,#ff7a32); box-shadow:0 8px 18px rgba(112,54,223,.22); }
+.header-cta { background:#1a1024; box-shadow:0 1px 0 rgba(255,255,255,.22) inset,0 8px 24px rgba(39,18,54,.15); }
+.hero { position:relative; }
+.hero::before { content:""; position:absolute; width:470px; height:470px; left:-300px; top:85px; border-radius:50%; background:radial-gradient(circle,rgba(255,121,51,.1),transparent 70%); pointer-events:none; }
+.hero h1 span { color:#a497ac; }
+.primary-button { background:linear-gradient(135deg,#7040ef,#8d4ff6 58%,#a257ef); box-shadow:0 14px 32px rgba(113,60,232,.25),0 1px 0 rgba(255,255,255,.25) inset; }
+.primary-button:hover { box-shadow:0 18px 38px rgba(113,60,232,.34); }
+.award-symbol { color:#a557ef; }
+.hero-product::before { background:radial-gradient(circle at 46% 38%,#fbf4ff 0,#eee3ff 56%,#ffe9dd 100%); box-shadow:inset 0 0 100px rgba(255,255,255,.86),0 35px 80px rgba(112,62,186,.08); }
+.hero-product::after { background-image:radial-gradient(#a87be5 1px,transparent 1px); }
+.radar { border-color:rgba(117,64,221,.18); }
+.hero-phone-wrap { filter:drop-shadow(0 35px 40px rgba(68,32,96,.23)); }
+.phone-screen { background:#f7f3fa; }
+.route-card { box-shadow:0 8px 24px rgba(61,32,82,.07); }
+.airline-badge { background:linear-gradient(135deg,#7943f2,#f45a9e); }
+.plane-dot { color:#8b4ff2!important; background:#f1eaff; }
+.detail-icon { color:#7d48f5; background:#f1eaff; }
+.chat-snippet { display:flex; flex-direction:column; justify-content:center; gap:7px; padding:12px; background:#eee6f6; background-image:radial-gradient(circle at 90% 10%,rgba(255,122,50,.17),transparent 35%); }
+.chat-snippet .bubble { max-width:80%; padding:7px 9px; border-radius:11px; font-size:8px; line-height:1.3; box-shadow:0 3px 9px rgba(49,24,68,.06); }
+.bubble-a { align-self:flex-start; color:#554c5d; background:#fff; border-bottom-left-radius:4px!important; }
+.bubble-b { align-self:flex-end; color:#fff; background:linear-gradient(135deg,#7a45ef,#9d55f1); border-bottom-right-radius:4px!important; }
+.signal-score>div:last-child strong { max-width:88px; font-size:13px; line-height:1.05; }
+.signal-score>div:first-child strong { color:#7a43ef; }
+.floating-notice { border-color:rgba(255,255,255,.86); box-shadow:0 18px 42px rgba(68,31,95,.15); }
+.notice-icon { color:#8448f1; background:#f1e9ff; }
+.status-pill { background:#1b1026; }
+.status-pill span { background:#ff7a32; box-shadow:0 0 0 4px rgba(255,122,50,.14); }
+.journey { background:radial-gradient(circle at 78% 38%,#26143a 0,#160d23 38%,#130b1d 78%); }
+.kicker.light { color:#bd94ff; }
+.section-intro>p:last-child,.stage-copy>p:not(.stage-eyebrow) { color:#a99db4; }
+.stage-tabs { border-color:#3d2c49; }
+.stage-visual::before { background:#241432; box-shadow:0 0 120px rgba(139,75,237,.13) inset; }
+.stage-orbit { border-color:#422c55; }
+.stage-card { background:rgba(42,25,55,.88); }
+.stage-card-bottom .green-check { color:#ff8644; background:rgba(255,134,68,.12); }
+.intelligence { background:#f7f3f8; }
+.card-label>span,.feature-icon { color:#7d48f5; background:#f0e8ff; }
+.prediction-card { background:#1c1028; }
+.prediction-card>p { color:#a293ad; }
+.forecast-ui { background:#29193a; border-color:rgba(255,255,255,.09); }
+.forecast-head { color:#b2a3bc; }
+.forecast-head b { color:#ff9a5f; background:rgba(255,122,50,.12); }
+.chart-line { background:#a55bf3; box-shadow:46px -11px 0 #a55bf3,92px -31px 0 #a55bf3; }
+.chart-line::after { background:#ff7a32; box-shadow:0 0 0 5px rgba(255,122,50,.15); }
+.forecast-reason { background:#1b1027; }
+.reason-icon { color:#bb81ff; background:#35204a; }
+.aircraft-map { background:linear-gradient(145deg,#eee7f6,#e6d9f1); }
+.map-land { background:#cbb9dd; }
+.air-path { border-color:#9b70c4; }
+.air-node { color:#60476d; }
+.air-node i { background:#8c4af0; }
+.air-node small { color:#8d7998; }
+.aircraft-plane { color:#f05a9f; filter:drop-shadow(0 4px 7px rgba(106,42,119,.25)); }
+.tower-card { background:#21132d; }
+.tower-copy>p { color:#aa9bb3; }
+.advisory-card { background:#31203f; }
+.storm-icon { color:#ff8a48; background:rgba(255,122,50,.13); }
+.advisory-top em { color:#ff9a62; background:rgba(255,122,50,.11); }
+.advisory-meter::before { background:#4a3656; }
+.advisory-meter>span { background:linear-gradient(90deg,#ff7a32,#f04fa2); }
+.alerts-card { background:linear-gradient(135deg,#6d38e5 0,#8a43ed 50%,#b34bd2 100%); }
+.friends-section { background:radial-gradient(circle at 72% 50%,#ff965d 0,#ff7433 38%,#ee532f 100%); }
+.kicker.pale { color:#ffe0d1; }
+.friends-visual::before { border-color:rgba(255,255,255,.18); }
+.trip-share-card { box-shadow:0 38px 70px rgba(107,37,24,.25); }
+.share-route i { color:#8447ef; background:#ddd1e8; }
+.share-route i svg { background:#f1e9ff; }
+.share-progress span { background:linear-gradient(90deg,#7a43ec,#f050a1); }
+.avatar-a { background:#8d48ee; }.avatar-b { background:#261631; }.avatar-c { background:#f04fa2; }
+.landed-notice { box-shadow:0 20px 40px rgba(95,29,18,.2); }
+.landed-notice>span { color:#7b42e9; background:#f0e7ff; }
+.passport-section { background:linear-gradient(145deg,#f5eaff 0,#efe0ff 55%,#ffe7da 100%); }
+.kicker.warm { color:#8e48e8; }
+.passport-heading>p:last-child { color:#77697f; }
+.passport-book { filter:drop-shadow(0 35px 35px rgba(71,34,92,.17)); }
+.passport-cover { color:#ffc09c; background:linear-gradient(145deg,#20102e,#3b1751); }
+.passport-cover::after { border-color:rgba(255,169,117,.3); }
+.globe-lines,.globe-lines span,.globe-lines i,.globe-lines b { border-color:rgba(255,173,122,.22); }
+.passport-page { background:#fdf9ff; box-shadow:inset 14px 0 22px rgba(65,31,80,.08); }
+.passport-map { border-color:#e4d4ed; background-image:linear-gradient(rgba(126,78,152,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(126,78,152,.07) 1px,transparent 1px); }
+.world-shape { background:#d8c6e1; }
+.passport-route { border-color:#9a4ee5; }
+.passport-dot { background:#ff7433; }
+.passport-stats div { border-color:#e7daed; }
+.passport-stats small { color:#917f9b; }
+.passport-side-stats article { border-color:rgba(82,40,103,.1); background:rgba(255,255,255,.55); }
+.passport-side-stats small { color:#9350cc; }.passport-side-stats p { color:#7e6d87; }.passport-side-stats article>div span { color:#f05a9f; }
+.airports-section { background:#150b20; }
+.airports-heading .kicker.sky { color:#bd8cff; }
+.airports-heading>p:last-child { color:#9c8da7; }
+.airport-dashboard { background:#21122d; box-shadow:0 38px 80px rgba(0,0,0,.3); }
+.airport-code { background:linear-gradient(135deg,#7840ec,#f05aa3); }
+.airport-toolbar small,.airport-metrics span,.board-head { color:#897a95; }
+.airport-metrics small { color:#8d7c99; }
+.airline-color { background:#8d4bef; }.color-1 { background:#ff7741; }.color-2 { background:#ef4f9e; }.color-3 { background:#d79fff; }.color-4 { background:#62417c; }
+.summary-pulse span { background:#f15ca4; }
+.summary-pulse span,.summary-pulse i,.summary-pulse b { border-color:rgba(169,83,238,.5); }
+.airport-summary p { color:#a294ad; }
+.details-section { background:#fffdfd; }
+.privacy-feature { background:#1b1026; }
+.privacy-feature .feature-icon,.privacy-lock>span { color:#b87cff; background:#30203f; }
+.privacy-feature p { color:#907ca0; }.privacy-feature small { color:#9e90a7; }
+.lock-ring { border-color:#432d53; }
+.family-feature { background:#f7f2f8; }
+.family-row i { background:#7d48f5; font-size:7px; }.family-row i:nth-child(2) { background:#f05a9f; }.family-row i:nth-child(3) { background:#ff7a32; }.family-row i:nth-child(4) { background:#271630; }
+.global-feature { background:#f0e6ff; }
+.city-ticker span { color:#806b8e; border-color:rgba(105,56,135,.09); background:rgba(255,255,255,.5); }
+.city-ticker b { color:#5a386d; }
+.stories-section { background:#f7f3f7; }
+.featured-review { background:#ff9560; border-color:#ee8250; color:#25122e; }
+.reviewer small { color:#7c412d; }
+.review-stars { color:#f06a2c; }
+.dark-review { background:#21132d; border-color:#21132d; }
+.download-section { background:radial-gradient(circle at 50% 15%,#ad53f2 0,#7b3fe8 43%,#5b28cc 100%); }
+.download-plane { box-shadow:0 25px 50px rgba(48,16,116,.25); }
+.download-button { box-shadow:0 20px 35px rgba(48,16,116,.22); }
+.site-footer { background:#140b1c; }
+.site-footer .brand-mark { color:white; background:linear-gradient(145deg,#6f38ee,#9c54f6 58%,#ff7a32); }
+.footer-bottom { border-color:#31213b; }
+
+@media (max-width:760px) {
+  .signal-score>div:last-child strong { max-width:78px; font-size:12px; }
+  .friends-section { background:linear-gradient(160deg,#ff7c3e,#eb4a30); }
+}

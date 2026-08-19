@@ -1,15 +1,15 @@
-# Northstar — Flighty UI Distillation
+# VibeSync — Flighty-Inspired Product Story
 
-An independent, from-scratch interface study that distills the design principles behind Flighty's public product website without copying its proprietary brand assets or source code.
+A responsive VibeSync product site that keeps Flighty's clear, cinematic storytelling architecture while using VibeSync's own AI conversation-coaching content, purple-orange palette, and product UI.
 
-## What was distilled
+## Experience
 
-- restrained editorial typography and Apple-like spacing
-- real-time information presented through calm, glanceable cards
+- conversation context, heat signals, tone options, and reply coaching
+- a three-stage interactive flow: analyze, choose a tone, and practice
+- AI practice-room scenarios with live coaching feedback
+- personal communication progress and context-memory dashboards
+- local-first privacy and explicit AI-use messaging
 - device mockups built entirely with semantic HTML and CSS
-- motion-led journey stages and notification choreography
-- delay forecasting, inbound-aircraft, ATC and live-airport visualizations
-- friends sharing, travel passport, reviews and conversion sections
 - responsive desktop and mobile layouts
 - keyboard-accessible navigation and reduced-motion support
 
@@ -37,6 +37,11 @@ npm run lint
 npm run build
 ```
 
+## Product links
+
+- [VibeSync website](https://www.vibesyncai.app/)
+- [VibeSync on the App Store](https://apps.apple.com/us/app/vibesync/id6760161877)
+
 ## Notes
 
-The demo brand, Northstar, all copy, flight data and interface artwork are original placeholders created for this study. Flighty is a trademark of its respective owner and is not affiliated with this project.
+The layout is an original implementation inspired by Flighty's public-facing storytelling patterns. It does not reuse Flighty's source code or proprietary brand assets.
